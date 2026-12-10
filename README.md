@@ -1,11 +1,11 @@
-#python practice
-##About
+# python practice
+## About
 This repository is for learning python.
-##Topics
+## Topics
 -python basics
 -Variables
 -Print statements
 -Conditions
 -loops
-##Author
+## Author
 Vedh
